@@ -1,0 +1,68 @@
+.dark-theme {
+  background: #0b141a;
+  color: #fff;
+}
+.light-theme {
+  background: #fff;
+  color: #000;
+}
+.sidebar {
+  background: #ededed;
+  padding: 1rem;
+  overflow-y: auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #075e54;
+  color: #fff;
+  padding: 0 20px;
+}
+.logout-btn {
+  background: #25d366;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.chat-content {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+  background: #ece5dd;
+}
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+.message-bubble {
+  margin-bottom: 10px;
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 12px;
+}
+.message-bubble.sent {
+  background: #dcf8c6;
+  margin-left: auto;
+}
+.message-bubble.received {
+  background: #fff;
+  margin-right: auto;
+}
+.input-bar {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #f0f0f0;
+}
+.input-bar input {
+  margin: 0 10px;
+}
+.typing {
+  text-align: center;
+  color: #888;
+  padding: 5px;
+  font-style: italic;
+}
